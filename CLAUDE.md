@@ -7,6 +7,6 @@ Cate (the site's owner, not a developer) gets GitHub's emails for this repositor
 
 ## Emails to Cate
 
-When Dom asks you to email Cate (clpates@hotmail.com or hello@catepates.co.nz), open with "Cate," on its own line, never "Hi darling", and sign off "Dominic x".
+When Dom asks you to email Cate (clpates@hotmail.com or hello@catepates.co.nz), open with "Dear Cate," or "Dearest Cate," on its own line, never "Hi darling", and sign off "Dominic x".
 
 See README.md for how the site works.
