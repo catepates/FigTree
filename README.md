@@ -12,6 +12,7 @@ Website for ceramic artist Cate Pates (Fig Tree Studio, Lower Hutt, Wellington),
 - **Cate's user guide:** https://claude.ai/code/artifact/529b7a76-0037-4ab1-9cb1-f321915992b3
 - **Developer guide (how everything connects):** https://claude.ai/code/artifact/561d3f59-6c7e-42d7-a63d-da6f188f3315
 - **Gallery introduction pack (for approaching galleries):** `docs/maker-introduction/` (three A4 pages: about Cate, recent pieces, CV). Edit `index.html`, then run `node docs/maker-introduction/build.cjs` to rebuild the PDF beside it. Contact email on it is hello@catepates.co.nz.
+- **Studio email setup guide (for Cate):** `docs/studio-email-setup/`: how to add hello@catepates.co.nz to iPhone Mail, Samsung Email, Windows Outlook or the Gmail app, as a web page (`index.html`, published at https://claude.ai/artifact/8zWYxGAawhTw2ua55rMh8k) and PDFs (one-page A3, two-page A4), with her CP mark and fox-and-raven watercolour. Rebuild the PDFs with `node docs/studio-email-setup/build-a3-pdf.cjs` (and `build-a4-pdf.cjs`).
 - **Migration guide (moving to Cate's accounts):** https://claude.ai/code/artifact/6a3bff73-b6cf-4f32-95b6-e5814d891f53
 - **Status check:** `/status.html` on the preview or live site
 - **Cate's work at ORA Gallery:** https://oragallery.co.nz/collections/cate-pates
